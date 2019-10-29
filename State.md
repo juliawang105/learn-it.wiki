@@ -8,7 +8,8 @@
         name:'The Giver',
         learnerId: 11,
         creatorId: 3
-        cardDeck: [1,2,3,4,5,6,7,8,9,10]
+        cardDeck: [1,2,3,4,5,6,7,8,9,10],
+        tags: [],
       },  
 
      20: {
@@ -16,7 +17,8 @@
         name:'A Long Walk to Water',
         learnerId: 5,
         creatorId: 4
-        cardDeck: [101,102,103,104,105,106,107]
+        cardDeck: [101,102,103,104,105,106,107],
+        tags: [],
       },  
     },
 
