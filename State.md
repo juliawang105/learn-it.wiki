@@ -1,25 +1,28 @@
+```javascript
 {
-
-entities: {
+ entities: {
 
     stacks: {
       1: {
         id: 1,
-        name:'Harry Potter Spells',
+        name:'The Giver',
         learnerId: 11,
         creatorId: 3
+        cardDeck: [1,2,3,4,5,6,7,8,9,10]
+
       },  
      20: {
         id: 20,
-        name:'Harry Potter Houses',
+        name:'A Long Walk to Water',
         learnerId: 5,
         creatorId: 4
+        cardDeck: [101,102,103,104,105,106,107]
       },  
     },
     users: {
       11: {
         id: 11,
-        username: "upto_nogood",
+        username: "chris_says_he_is_cool",
         createdStackIds: [1,5],        
       },
       5: {
@@ -31,14 +34,17 @@ entities: {
     },
     cards: {
       10: {
-        question: 'What are the names of the 3 Unforgivable Curses?',
-        answer: 'Avada Kedavra, Imperius, and Cruciatus',
+        question: 'What is Elsewhere?',
+        answer: 'Elsewhere is what the Community tells the people the elderly or the sick go. In fact, it means 
+                 they are being killed.',
         stack_id: 1,
+        flipped: true,
       },
       11: {
-        question: 'What are the names of the four Harry Potter Houses?',
-        answer: 'Gryffindor, Hufflepuff, Ravenclaw, and Slytherin',
+        question: 'Where does A Long Walk to Water take place?',
+        answer: 'South Sudan',
         stack_id: 20,
+        flipped: false
       },
     }
   },
@@ -59,3 +65,4 @@ entities: {
     currentUserId: 7 
   }
 }
+```
