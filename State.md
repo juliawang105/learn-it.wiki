@@ -9,8 +9,8 @@
         learnerId: 11,
         creatorId: 3
         cardDeck: [1,2,3,4,5,6,7,8,9,10]
-
       },  
+
      20: {
         id: 20,
         name:'A Long Walk to Water',
@@ -19,6 +19,7 @@
         cardDeck: [101,102,103,104,105,106,107]
       },  
     },
+
     users: {
       11: {
         id: 11,
@@ -27,11 +28,11 @@
       },
       5: {
         id: 5,
-        username: "hogwarts_admin",
+        username: "hogwarts",
         createdStackIds: [3,20,75],        
       },
-      
     },
+
     cards: {
       10: {
         question: 'What is Elsewhere?',
@@ -40,6 +41,7 @@
         stack_id: 1,
         flipped: true,
       },
+
       11: {
         question: 'Where does A Long Walk to Water take place?',
         answer: 'South Sudan',
@@ -50,18 +52,15 @@
   },
 
   ui: {
-
     loading: true/false
   },
 
   errors: {
-
     login: ["Incorrect username/password combination"],
     cardForm: ["Card question/answer cannot be blank"],
   },
 
   session: { 
-
     currentUserId: 7 
   }
 }
