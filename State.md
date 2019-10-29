@@ -36,7 +36,7 @@
     cards: {
       10: {
         question: 'What is Elsewhere?',
-        answer: 'Elsewhere is what the Community tells the people the elderly or the sick go. In fact, it means 
+        answer: 'Elsewhere is what the Community tells the people where the elderly or the sick go. In fact, it means 
                  they are being killed.',
         stack_id: 1,
         flipped: true,
