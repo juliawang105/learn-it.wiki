@@ -1,5 +1,43 @@
-Users 
+# `users`
 
-Stacks 
 
-Cards 
+| `column name`           | data     	| details                   	|
+|-----------------	|----------	|---------------------------	|
+| `id `             	| integer  	| not null, primary key     	|
+| `username`        	| string   	| not null, indexed, unique 	|
+| `email`           	| string   	| not null, indexed, unique 	|
+| `password_digest` 	| string   	| not null                  	|
+| `session_token`   	| string   	| not null, indexed, unique 	|
+| `created_at`      	| datetime 	| not null                  	|
+| `updated_at`     	| datetime 	| not null                  	|
+* index on `username, unique: true`
+* index on `email, unique: true`
+* index on `session_token, unique: true`
+
+# `stacks` 
+
+| column name |  data   	| details               	|
+|-------------	|---------	|-----------------------	|
+| `id`          | integer 	| not null, primary key 	|
+| `name`        | string  	| not null, indexed, unique     |
+| `learner_id`  | integer 	| foreign key           	|
+| `creator_id`  | integer 	| foreign key           	|
+| `created_at`  | datetime 	| not null                  	|
+| `updated_at`  | datetime 	| not null                  	|
+* index on `name, unique: true` 
+* stacks can have creators/learners. both ids reference users 
+
+# `cards` 
+
+
+| column name | data    	| details               	|
+|-------------	|---------	|-----------------------	|
+| `id`          | integer 	| not null, primary key 	|
+| `question`    | string  	| not null, indexed             |
+| `answer`     	| string  	| not null, indexed             |
+| `stack_id`    | integer 	| not null, foreign key, indexed, unique|
+| `know_level`  | integer 	| not null, range[1-4]  	|
+| `created_at`  | datetime 	| not null                  	|
+| `updated_at`  | datetime 	| not null                  	|
+* stack_id references `stacks` 
+* index on `[:question, :answer], unique: true`
