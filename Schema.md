@@ -21,7 +21,7 @@
 | `id`          | integer 	| not null, primary key 	|
 | `name`        | string  	| not null, indexed, unique     |
 | `learner_id`  | integer 	| foreign key           	|
-| `creator_id`  | integer 	| foreign key           	|
+| `creator_id`  | integer 	| not null, foreign key           	|
 | `created_at`  | datetime 	| not null                  	|
 | `updated_at`  | datetime 	| not null                  	|
 * index on `name, unique: true` 
