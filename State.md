@@ -40,6 +40,7 @@
                  they are being killed.',
         stack_id: 1,
         flipped: true,
+        know_level: 5,
       },
 
       11: {
@@ -47,6 +48,7 @@
         answer: 'South Sudan',
         stack_id: 20,
         flipped: false
+        know_level: 2,
       },
     }
   },
