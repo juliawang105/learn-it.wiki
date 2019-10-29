@@ -40,4 +40,4 @@
 | `updated_at`  | datetime 	| not null                  	|
 * stack_id references `stacks` 
 * index on `question`
-* index on 'answer`
+* index on `answer`
