@@ -36,7 +36,6 @@
 | `question`    | string  	| not null, indexed             |
 | `answer`     	| string  	| not null, indexed             |
 | `stack_id`    | integer 	| not null, foreign key, indexed, unique|
-| `know_level`  | integer 	| not null, range[1-4]  	|
 | `created_at`  | datetime 	| not null                  	|
 | `updated_at`  | datetime 	| not null                  	|
 * stack_id references `stacks` 
