@@ -48,6 +48,7 @@
 
 #`tags` 
 
+
 | column name | data    	| details               	|
 |-------------	|---------	|-----------------------	|
 | `id`          | integer 	| not null, primary key 	|
