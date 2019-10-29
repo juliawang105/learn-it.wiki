@@ -35,6 +35,7 @@
 | `id`          | integer 	| not null, primary key 	|
 | `question`    | string  	| not null, indexed             |
 | `answer`     	| string  	| not null, indexed             |
+| `know_level`  | integer  	| not null, range[1-5]          |
 | `flipped`     | boolean  	| not null, default:false       |
 | `stack_id`    | integer 	| not null, foreign key, indexed, unique|
 | `created_at`  | datetime 	| not null                  	|
