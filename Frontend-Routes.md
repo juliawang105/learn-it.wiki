@@ -2,19 +2,19 @@
 * /signup
 * /login
 
-### Stacks
-* /stacks (stack index, only available if logged in)  
-* /stacks/new (create a new stack)
-* /stacks/:id (show page for specific deck) 
-* /stacks/:id/edit (editing a stack)
+### Decks
+* /decks (deck index, only available if logged in)  
+* /decks/new (create a new deck)
+* /decks/:id (show page for specific deck) 
+* /decks/:id/edit (editing a deck)
 
 ### Categories 
-* /categories (stack searching/categories)
+* /categories (deck searching/categories)
 
 ### Cards 
-* /stacks/:id/study/:cardId (specific card)
-* /stacks/:id/study/new (create new card)
-* /stacks/:id/study/:cardId/edit (edit specific card)
+* /decks/:id/study/:cardId (specific card)
+* /decks/:id/study/new (create new card)
+* /decks/:id/study/:cardId/edit (edit specific card)
 
 
 
