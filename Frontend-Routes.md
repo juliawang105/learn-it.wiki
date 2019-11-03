@@ -12,9 +12,9 @@
 * /categories (deck searching/categories)
 
 ### Cards 
-* /decks/:id/study/:cardId (specific card)
-* /decks/:id/study/new (create new card)
-* /decks/:id/study/:cardId/edit (edit specific card)
+* /decks/:deckId/cards/:cardId (specific card)
+* /decks/:deckId/cards/new (create new card)
+* /decks/:deckId/cards/:cardId/edit (edit specific card)
 
 
 
