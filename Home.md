@@ -4,5 +4,5 @@ Welcome to the FlipBrain wiki!
 * [MVP List ](https://github.com/juliawang105/fullstack/wiki/MVP-List) 
 * [Schema](https://github.com/juliawang105/fullstack/wiki/Schema)
 * [Sample State ](https://github.com/juliawang105/fullstack/wiki/State)
-* Frontend Routes and Components 
+* [Frontend Routes ](https://github.com/juliawang105/fullstack/wiki/Frontend-Routes)
 * Backend Routes 
