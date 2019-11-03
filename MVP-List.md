@@ -18,5 +18,4 @@
 * Logged in users can add categories for stacks 
 
 5. Search
-* Logged in users can search by tags 
-* Logged in users can search by keywords 
+* Logged in users can search by categories  
