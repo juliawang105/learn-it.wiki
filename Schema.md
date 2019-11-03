@@ -46,7 +46,7 @@
 * index on `question`
 * index on `answer`
 
-# `tags` 
+# `subjects` 
 
 
 | column name | data    	| details               	|
