@@ -1,4 +1,4 @@
-## # Noggin' Noddin'
+## # FlipBrain
 1. Users
   * Users can signup, login, logout, delete account
   * Users can use the demo login to try out the site
