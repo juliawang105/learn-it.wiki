@@ -2,7 +2,7 @@
 {
  entities: {
 
-    stacks: {
+    decks: {
       1: {
         id: 1,
         name:'The Giver',
@@ -26,12 +26,12 @@
       11: {
         id: 11,
         username: "chris_says_he_is_cool",
-        createdStackIds: [1,5],        
+        createdDeckIds: [1,5],        
       },
       5: {
         id: 5,
         username: "hogwarts",
-        createdStackIds: [3,20,75],        
+        createdDeckIds: [3,20,75],        
       },
     },
 
@@ -40,7 +40,7 @@
         question: 'What is Elsewhere?',
         answer: 'Elsewhere is what the Community tells the people where the elderly or the sick go. In fact, it means 
                  they are being killed.',
-        stack_id: 1,
+        deck_id: 1,
         flipped: true,
         know_level: 5,
       },
@@ -48,7 +48,7 @@
       11: {
         question: 'Where does A Long Walk to Water take place?',
         answer: 'South Sudan',
-        stack_id: 20,
+        deck_id: 20,
         flipped: false
         know_level: 2,
       },
