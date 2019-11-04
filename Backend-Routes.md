@@ -18,7 +18,7 @@
 * `DELETE /api/decks/:id` - deck delete 
 
 ### cards
-* `POST /api/decks/:deckId/cards` 
+* `POST /api/decks/:deck_id/cards` 
 * `PATCH /api/cards/:id`  
 * `DELETE /api/cards/:id` 
 
