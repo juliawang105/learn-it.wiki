@@ -8,8 +8,6 @@
         name:'The Giver',
         learnerId: 11,
         creatorId: 3
-        cardDeck: [1,2,3,4,5,6,7,8,9,10],
-        categories: [],
       },  
 
      20: {
@@ -17,43 +15,64 @@
         name:'A Long Walk to Water',
         learnerId: 5,
         creatorId: 4
-        cardDeck: [101,102,103,104,105,106,107],
-        categories: [],
       },  
     },
 
     users: {
       11: {
         id: 11,
-        username: "chris_says_he_is_cool",
-        createdDeckIds: [1,5],        
+        username: "chris_says_he_is_cool",        
       },
       5: {
         id: 5,
-        username: "hogwarts",
-        createdDeckIds: [3,20,75],        
+        username: "hogwarts",       
       },
     },
 
     cards: {
       10: {
         question: 'What is Elsewhere?',
-        answer: 'Elsewhere is what the Community tells the people where the elderly or the sick go. In fact, it means 
-                 they are being killed.',
-        deck_id: 1,
+        answer: 'Elsewhere is what the Community tells the people where the elderly or the sick go. In fact, it 
+                 means they are being killed.',
         flipped: true,
-        know_level: 5,
       },
 
       11: {
         question: 'Where does A Long Walk to Water take place?',
         answer: 'South Sudan',
-        deck_id: 20,
         flipped: false
-        know_level: 2,
       },
     }
   },
+  
+   know_levels: {
+      1: {1},
+      2: {2},
+    },
+  
+   categories: {
+       1: {
+        name: Literature
+       },
+       2: {
+        name: Biology
+       },
+    },
+  
+ decksAndLearners: {
+      1: {
+       deckId: 4,
+       learnerId: 5
+    },
+      10: {
+       deckId: 10,
+       learnerId: 5
+    },
+     21: {
+       deckId: 4,
+       learnerId: 19
+    },
+  }
 
   ui: {
     loading: true/false
