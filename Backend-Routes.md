@@ -11,17 +11,17 @@
 * `DELETE /api/session` - log out 
 
 ### decks
-* `GET /api/decks` - all decks 
-* `GET /api/decks/:id` - deck show 
-* `POST /api/decks` - deck create 
+* `GET /api/decks` - all decks, decks index page 
+* `GET /api/decks/:id` - specific deck's show page
+* `POST /api/decks` - create a deck
 * `PATCH /api/decks/:id` - deck edit 
 * `DELETE /api/decks/:id` - deck delete 
 
 ### cards
-* `POST /api/decks/:deck_id/cards` 
-* `PATCH /api/cards/:id`  
-* `DELETE /api/cards/:id` 
+* `POST /api/decks/:deck_id/cards` - create a card specific to a deck
+* `PATCH /api/cards/:id`  - edit a specific card  
+* `DELETE /api/cards/:id` - delete a specific card 
 
 ### categories
-* `GET /api/categories`
+* `GET /api/categories` - display all categories 
 
