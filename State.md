@@ -87,7 +87,7 @@
      20: {
         cardId: 17,
         knowId: 4,
-       l earnerId: 20
+        learnerId: 20
       },
    },
 
