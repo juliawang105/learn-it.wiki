@@ -23,6 +23,7 @@
         id: 11,
         username: "chris_says_he_is_cool",        
       },
+
       5: {
         id: 5,
         username: "hogwarts",       
@@ -53,6 +54,7 @@
        1: {
         name: Literature
        },
+
        2: {
         name: Biology
        },
@@ -62,15 +64,17 @@
        1: {
         deckId: 4,
         learnerId: 5
-     },
+      },
+
        10: {
         deckId: 10,
         learnerId: 5
-     },
+      },
+
        21: {
         deckId: 4,
         learnerId: 19
-     },
+      },
    },
 
    cardKnowLevels: {
@@ -78,20 +82,20 @@
         cardId: 4,
         knowId: 3,
         learnerId: 5
-     },
+      },
 
      20: {
         cardId: 17,
         knowId: 4,
        l earnerId: 20
-     },
+      },
    },
 
    decksAndCategories: {
       11: {
         deckId: 4,
         categoryId: 9,
-     },
+      },
    },
 
   ui: {
