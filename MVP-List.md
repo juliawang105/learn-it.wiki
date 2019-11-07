@@ -1,4 +1,4 @@
-## # FlipBrain
+## Learn It
 1. Hosting on Heroku (1 day)
 
 2. User Auth (3 days)
