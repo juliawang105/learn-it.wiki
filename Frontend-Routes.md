@@ -1,18 +1,18 @@
 ### Sessions
-* /signup
-* /login
+* `/signup`
+* `/login`
 
 ### Decks
-* /decks (deck index, only available if logged in)  
-* /decks/new (create a new deck)
-* /decks/:id (show page for specific deck) 
-* /decks/:id/edit (editing a deck)
+* `/decks (deck index, only available if logged in)`  
+* `/decks/new (create a new deck)`
+* `/decks/:id (show page for specific deck)` 
+* `/decks/:id/edit (editing a deck)`
 
 ### Categories 
-* /categories (deck searching/categories)
+* `/categories (deck searching/categories)`
 
 ### Cards 
-* /cards/:cardId/edit (edit specific card)
+* `/cards/:cardId/edit (edit specific card)`
 
 
 
