@@ -4,8 +4,9 @@
 | `column name`           | data     	| details                   	|
 |-----------------	|----------	|---------------------------	|
 | `id `             	| integer  	| not null, primary key     	|
-| `username`        	| string   	| not null, indexed, unique 	|
 | `email`           	| string   	| not null, indexed, unique 	|
+| `first_name`          | string   	| 	                        |
+| `last_name`           | string   	|                        	|
 | `password_digest` 	| string   	| not null                  	|
 | `session_token`   	| string   	| not null, indexed, unique 	|
 | `created_at`      	| datetime 	| not null                  	|
@@ -25,13 +26,11 @@
 | `updated_at`  | datetime 	| not null                  	|
 * index on `name, unique: true` 
 * decks can have creator_id reference users 
-* joins table for learners and decks
-* joins table for categories and decks
 
 # `cards` 
 
 
-| column name | data    	| details               	|
+| column name   | data    	| details               	|
 |-------------	|---------	|-----------------------	|
 | `id`          | integer 	| not null, primary key 	|
 | `question`    | string  	| not null, indexed             |
@@ -42,7 +41,14 @@
 * deck_id references `decks` 
 * index on `question`
 * index on `answer`
-* know_level joins table 
+
+# `know_levels` 
+| column name   | data    	| details               	|
+|-------------	|---------	|-----------------------	|
+| `id`          | integer 	| not null, primary key 	|
+| `level`       | integer 	| not null	                |
+| `created_at`  | datetime 	| not null                  	|
+| `updated_at`  | datetime 	| not null                  	|
 
 # `categories` 
 
@@ -51,6 +57,50 @@
 |-------------	|---------	|-----------------------	|
 | `id`          | integer 	| not null, primary key 	|
 | `name`        | string  	| not null, indexed, unique     |
-| `created_at`      	| datetime 	| not null                  	|
-| `updated_at`     	| datetime 	| not null                  	|
+| `created_at`  | datetime 	| not null                  	|
+| `updated_at`  | datetime 	| not null                  	|
+
+# `decks_and_learners`
+
+| column name | data    	| details               	|
+|-------------	|---------	|-----------------------	|
+| `id`          | integer 	| not null, primary key 	|
+| `deck_id`     | integer  	| not null                      |
+| `learner_id`  | integer	| not null                      |
+| `created_at`  | datetime 	| not null                  	|
+| `updated_at`  | datetime 	| not null                  	|
+
+* joins table 
+* deck_id references decks 
+* learner_id references users
+
+# `card_know_level`
+| column name | data    	| details               	|
+|-------------	|---------	|-----------------------	|
+| `id`          | integer 	| not null, primary key 	|
+| `card_id`     | integer  	| not null                      |
+| `level_id`     | integer	| not null                      |
+| `learner_id`  | integer	| not null                      |
+| `created_at`  | datetime 	| not null                  	|
+| `updated_at`  | datetime 	| not null                  	|
+
+* joins table
+* card_id references cards
+* level_id references know_levels
+* learner_id references users 
+
+# `decks_and_categories` 
+
+| column name | data    	| details               	|
+|-------------	|---------	|-----------------------	|
+| `id`          | integer 	| not null, primary key 	|
+| `deck_id`     | integer  	| not null                      |
+| `category_id` | integer	| not null                      |
+| `created_at`  | datetime 	| not null                  	|
+| `updated_at`  | datetime 	| not null                  	|
+
+* joins table 
+* category_id references categories 
+* deck_id references decks 
+
 
