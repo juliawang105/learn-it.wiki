@@ -42,8 +42,7 @@
         answer: 'South Sudan',
         flipped: false
       },
-    }
-  },
+    },
   
    know_levels: {
       1: {1},
@@ -59,40 +58,41 @@
        },
     },
   
- decksAndLearners: {
-      1: {
-       deckId: 4,
-       learnerId: 5
-    },
-      10: {
-       deckId: 10,
-       learnerId: 5
-    },
-     21: {
-       deckId: 4,
-       learnerId: 19
-    },
-  },
+   decksAndLearners: {
+       1: {
+        deckId: 4,
+        learnerId: 5
+     },
+       10: {
+        deckId: 10,
+        learnerId: 5
+     },
+       21: {
+        deckId: 4,
+        learnerId: 19
+     },
+   },
 
-  cardKnowLevels: {
-    1: {
-       cardId: 4,
-       knowId: 3,
-       learnerId: 5
-    },
-    20: {
-       cardId: 17,
-       knowId: 4,
-       learnerId: 20
-    },
-  },
+   cardKnowLevels: {
+     1: {
+        cardId: 4,
+        knowId: 3,
+        learnerId: 5
+     },
 
-  decksAndCategories: {
-     11: {
-       deckId: 4,
-       categoryId: 9,
-    },
-  }
+     20: {
+        cardId: 17,
+        knowId: 4,
+       l earnerId: 20
+     },
+   },
+
+   decksAndCategories: {
+      11: {
+        deckId: 4,
+        categoryId: 9,
+     },
+   },
 
   ui: {
     loading: true/false
