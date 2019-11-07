@@ -1,4 +1,5 @@
 Welcome to the Learn It wiki! 
+-This app clone serves as a digital-flashcards learning tool. 
 
 [Link to live demo](https://brainscape-learnit.herokuapp.com/#/)
 
