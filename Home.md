@@ -1,6 +1,8 @@
-Welcome to the FlipBrain wiki! 
+Welcome to the Learn It wiki! 
 
-## FlipBrain Design Documents 
+[Link to live demo](https://brainscape-learnit.herokuapp.com/#/)
+
+## Learn It Design Documents 
 * [MVP List ](https://github.com/juliawang105/fullstack/wiki/MVP-List) 
 * [Schema](https://github.com/juliawang105/fullstack/wiki/Schema)
 * [Sample State ](https://github.com/juliawang105/fullstack/wiki/State)
