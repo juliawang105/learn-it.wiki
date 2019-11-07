@@ -72,6 +72,26 @@
        deckId: 4,
        learnerId: 19
     },
+  },
+
+  cardKnowLevels: {
+    1: {
+       cardId: 4,
+       knowId: 3,
+       learnerId: 5
+    },
+    20: {
+       cardId: 17,
+       knowId: 4,
+       learnerId: 20
+    },
+  },
+
+  decksAndCategories: {
+     11: {
+       deckId: 4,
+       categoryId: 9,
+    },
   }
 
   ui: {
