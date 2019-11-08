@@ -60,7 +60,7 @@
 | `created_at`  | datetime 	| not null                  	|
 | `updated_at`  | datetime 	| not null                  	|
 
-# `decks_and_learners`
+# `saves`
 
 | column name | data    	| details               	|
 |-------------	|---------	|-----------------------	|
@@ -74,7 +74,7 @@
 * deck_id references decks 
 * learner_id references users
 
-# `card_know_level`
+# `levels`
 | column name | data    	| details               	|
 |-------------	|---------	|-----------------------	|
 | `id`          | integer 	| not null, primary key 	|
@@ -89,7 +89,7 @@
 * level_id references know_levels
 * learner_id references users 
 
-# `decks_and_categories` 
+# `label_groups` 
 
 | column name | data    	| details               	|
 |-------------	|---------	|-----------------------	|
