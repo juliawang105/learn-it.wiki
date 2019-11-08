@@ -8,8 +8,12 @@
 * `/decks/:id (show page for specific deck)` 
 * `/decks/:id/edit (editing a deck)`
 
-### Categories 
-* `/categories (deck searching/categories)`
+### tags 
+* `/tags (deck searching/tags)`
+
+### subjects
+* `/subjects (index page for all subjects)`
+* /subjects/:id (show page for specific subject with associated decks)
 
 ### Cards 
 * `/cards/:cardId/edit (edit specific card)`
