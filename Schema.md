@@ -22,10 +22,12 @@
 | `id`          | integer 	| not null, primary key 	|
 | `name`        | string  	| not null, indexed, unique     |
 | `creator_id`  | integer 	| not null, foreign key         |
+| `subject_id`  | integer 	| not null, foreign key         |
 | `created_at`  | datetime 	| not null                  	|
 | `updated_at`  | datetime 	| not null                  	|
 * index on `name, unique: true` 
 * decks can have creator_id reference users 
+* subject_id references subjects 
 
 # `cards` 
 
@@ -50,8 +52,16 @@
 | `created_at`  | datetime 	| not null                  	|
 | `updated_at`  | datetime 	| not null                  	|
 
-# `categories` 
+# `subjects` 
 
+| column name | data    	| details               	|
+|-------------	|---------	|-----------------------	|
+| `id`          | integer 	| not null, primary key 	|
+| `name`        | string  	| not null, indexed, unique     |
+| `created_at`  | datetime 	| not null                  	|
+| `updated_at`  | datetime 	| not null                  	|
+
+# `tags` 
 
 | column name | data    	| details               	|
 |-------------	|---------	|-----------------------	|
@@ -95,12 +105,12 @@
 |-------------	|---------	|-----------------------	|
 | `id`          | integer 	| not null, primary key 	|
 | `deck_id`     | integer  	| not null                      |
-| `category_id` | integer	| not null                      |
+| `tag_id`      | integer	| not null                      |
 | `created_at`  | datetime 	| not null                  	|
 | `updated_at`  | datetime 	| not null                  	|
 
 * joins table 
-* category_id references categories 
+* tag_id references tags 
 * deck_id references decks 
 
 
