@@ -7,20 +7,20 @@
   * Users cannot use certain features without signing in(viewing, saving decks, creating decks)
 
 3. Create/Delete Decks (3 days)
-* Logged in users can create new decks 
-* Logged in users can delete decks from their saved set of decks 
-* Logged in users can edit decks they've created 
+  * Logged in users can create new decks 
+  * Logged in users can save/un-save decks
+  * Logged in users can edit decks they've created 
+  * Logged in users can delete decks they've created 
 
 4. Study decks (3 days)
-* Study decks can be saved by users 
-* Study decks can have any number of cards 
-* Users can add/delete cards 
+ * Logged in users can go through cards 
+ * Logged in users can rank how well they know each card 
 
 5. Tags (3 days)
-* Logged in users can create tags for decks
-* Logged in users can add tags for decks
+  * Logged in users can create tags for decks
+  * Logged in users can add tags for decks
 
 6. Search (3 days)
-* Logged in users can search by tags or subjects  
+ * Logged in users can search by tags or subjects  
 
 7. Production README (1 day)
