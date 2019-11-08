@@ -6,13 +6,15 @@
         1: {
           id: 1,
           name:'The Giver',
-          creatorId: 3
+          creatorId: 3,
+          subjectId: 5
         },  
 
        20: {
           id: 20,
           name:'A Long Walk to Water',
-          creatorId: 4
+          creatorId: 4,
+          subjectId: 5
         },  
       },
 
@@ -44,6 +46,19 @@
           flipped: false
         },
       },
+
+
+     subjects: {
+         5: {
+          id: 5,
+          name: 'Chemistry'
+         },
+
+         10: {
+          id: 10,
+          name: 'Art History'
+         },
+      },
     
      know_levels: {
         1: {
@@ -56,15 +71,15 @@
         },
       },
     
-     categories: {
+     tags: {
          1: {
           id: 1,
-          name: Literature
+          name: 'writing support'
          },
 
          2: {
           id: 2,
-          name: Biology
+          name: 'respiration system'
          },
       },
     
