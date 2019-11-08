@@ -24,4 +24,7 @@
 
 ### categories
 * `GET /api/categories` - display all categories 
+* `POST /api/categories` - create a category
+* `PATCH /api/categories/:id` - category edit 
+* `DELETE /api/categories/:id` - category delete 
 
