@@ -2,101 +2,102 @@
 {
  entities: {
 
-    decks: {
-      1: {
-        id: 1,
-        name:'The Giver',
-        learnerId: 11,
-        creatorId: 3
-      },  
+      decks: {
+        1: {
+          id: 1,
+          name:'The Giver',
+          learnerId: 11,
+          creatorId: 3
+        },  
 
-     20: {
-        id: 20,
-        name:'A Long Walk to Water',
-        learnerId: 5,
-        creatorId: 4
-      },  
-    },
-
-    users: {
-      11: {
-        id: 11,
-        username: "chris_says_he_is_cool",        
+       20: {
+          id: 20,
+          name:'A Long Walk to Water',
+          learnerId: 5,
+          creatorId: 4
+        },  
       },
 
-      5: {
-        id: 5,
-        username: "hogwarts",       
-      },
-    },
+      users: {
+        11: {
+          id: 11,
+          username: "chris_says_he_is_cool",        
+        },
 
-    cards: {
-      10: {
-        question: 'What is Elsewhere?',
-        answer: 'Elsewhere is what the Community tells the people where the elderly or the sick go. In fact, it 
-                 means they are being killed.',
-        flipped: true,
+        5: {
+          id: 5,
+          username: "hogwarts",       
+        },
       },
 
-      11: {
-        question: 'Where does A Long Walk to Water take place?',
-        answer: 'South Sudan',
-        flipped: false
+      cards: {
+        10: {
+          question: 'What is Elsewhere?',
+          answer: 'Elsewhere is what the Community tells the people where the elderly or the sick go. In fact, it 
+                   means they are being killed.',
+          flipped: true,
+        },
+
+        11: {
+          question: 'Where does A Long Walk to Water take place?',
+          answer: 'South Sudan',
+          flipped: false
+        },
       },
-    },
-  
-   know_levels: {
-      1: {1},
-      2: {2},
-    },
-  
-   categories: {
+    
+     know_levels: {
+        1: {1},
+        2: {2},
+      },
+    
+     categories: {
+         1: {
+          name: Literature
+         },
+
+         2: {
+          name: Biology
+         },
+      },
+    
+     decksAndLearners: {
+         1: {
+          deckId: 4,
+          learnerId: 5
+        },
+
+         10: {
+          deckId: 10,
+          learnerId: 5
+        },
+
+         21: {
+          deckId: 4,
+          learnerId: 19
+        },
+     },
+
+     cardKnowLevels: {
        1: {
-        name: Literature
-       },
+          cardId: 4,
+          knowId: 3,
+          learnerId: 5
+        },
 
-       2: {
-        name: Biology
-       },
-    },
-  
-   decksAndLearners: {
-       1: {
-        deckId: 4,
-        learnerId: 5
-      },
+       20: {
+          cardId: 17,
+          knowId: 4,
+          learnerId: 20
+        },
+     },
 
-       10: {
-        deckId: 10,
-        learnerId: 5
-      },
-
-       21: {
-        deckId: 4,
-        learnerId: 19
-      },
-   },
-
-   cardKnowLevels: {
-     1: {
-        cardId: 4,
-        knowId: 3,
-        learnerId: 5
-      },
-
-     20: {
-        cardId: 17,
-        knowId: 4,
-        learnerId: 20
-      },
-   },
-
-   decksAndCategories: {
-      11: {
-        deckId: 4,
-        categoryId: 9,
-      },
-   },
+     decksAndCategories: {
+        11: {
+          deckId: 4,
+          categoryId: 9,
+        },
+     },
+  }
 
   ui: {
     loading: true/false
