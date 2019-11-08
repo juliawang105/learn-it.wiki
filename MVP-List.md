@@ -6,7 +6,7 @@
   * Users can use the demo login to try out the site
   * Users cannot use certain features without signing in(viewing, saving decks, creating decks)
 
-3. Create/Delete Decks (3 days)
+3. Create/Delete Decks (4 days)
   * Logged in users can create new decks 
   * Logged in users can save/un-save decks
   * Logged in users can edit decks they've created 
