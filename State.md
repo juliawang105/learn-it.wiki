@@ -104,7 +104,7 @@
         },
      },
 
-     decksAndCategories: {
+     labelGroups: {
         11: {
           id: 11,
           deckId: 4,
