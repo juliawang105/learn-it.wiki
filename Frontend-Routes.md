@@ -13,7 +13,7 @@
 
 ### subjects
 * `/subjects (index page for all subjects)`
-* /subjects/:id (show page for specific subject with associated decks)
+* `/subjects/:id (show page for specific subject with associated decks)`
 
 ### Cards 
 * `/cards/:cardId/edit (edit specific card)`
