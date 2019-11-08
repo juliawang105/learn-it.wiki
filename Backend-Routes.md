@@ -12,7 +12,7 @@
 
 ### decks
 * `GET /api/decks` - all decks, decks index page 
-* `GET /api/decks/:id` - specific deck's show page
+* `GET /api/decks/:id` - specific deck's show page- displays all the cards in that deck
 * `POST /api/decks` - create a deck
 * `PATCH /api/decks/:id` - deck edit 
 * `DELETE /api/decks/:id` - deck delete 
@@ -22,9 +22,11 @@
 * `PATCH /api/cards/:id`  - edit a specific card  
 * `DELETE /api/cards/:id` - delete a specific card 
 
-### categories
-* `GET /api/categories` - display all categories 
-* `POST /api/categories` - create a category
-* `PATCH /api/categories/:id` - category edit 
-* `DELETE /api/categories/:id` - category delete 
+### subjects
+* `GET /api/subjects` - all subjects, subjects index page 
+* `GET /api/subjects/:id` - specific deck's show page- displays all decks under that subject 
+
+### tags
+* `GET /api/tags` - display all tags
+
 
