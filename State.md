@@ -68,7 +68,7 @@
          },
       },
     
-     decksAndLearners: {
+     saves: {
          1: {
           id: 1,
           deckId: 4,
@@ -88,7 +88,7 @@
         },
      },
 
-     cardKnowLevels: {
+     levels: {
        1: {
           id: 1,
           cardId: 4,
