@@ -16,11 +16,11 @@
 * Study decks can have any number of cards 
 * Users can add/delete cards 
 
-5. Categories (3 days)
-* Logged in users can create categories for decks
-* Logged in users can add categories for decks
+5. Tags (3 days)
+* Logged in users can create tags for decks
+* Logged in users can add tags for decks
 
 6. Search (3 days)
-* Logged in users can search by categories  
+* Logged in users can search by tags or subjects  
 
 7. Production README (1 day)
