@@ -46,8 +46,14 @@
       },
     
      know_levels: {
-        1: {1},
-        2: {2},
+        1: {
+           id: 1,
+           level: 1
+        },
+        2: {
+           id: 2,
+           level: 2
+        },
       },
     
      categories: {
