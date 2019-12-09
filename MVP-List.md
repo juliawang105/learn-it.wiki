@@ -20,7 +20,7 @@
   * Logged in users can create tags for decks
   * Logged in users can add tags for decks
 
-6. Search (3 days)
+6. Bonus: Search (3 days)
  * Logged in users can search by tags or subjects  
 
 7. Production README (1 day)
