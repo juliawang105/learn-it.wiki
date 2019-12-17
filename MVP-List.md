@@ -16,11 +16,17 @@
  * Logged in users can go through cards 
  * Logged in users can rank how well they know each card 
 
-5. Tags (3 days)
+5. Search (2 days)
+ * Logged in users can search by deck name
+
+6. Bonus: Tags (3 days)
   * Logged in users can create tags for decks
   * Logged in users can add tags for decks
+  * Logged in users can filter by tags
 
-6. Bonus: Search (3 days)
- * Logged in users can search by tags or subjects  
+
+ 
+
+ 
 
 7. Production README (1 day)
